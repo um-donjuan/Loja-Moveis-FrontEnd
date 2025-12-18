@@ -1,0 +1,312 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: "Merriweather", serif;
+}
+
+.formulario {
+    position: fixed;
+    top: 20%;
+    left: 50%;
+    background-color: #c9c3c3;
+    padding: 1.5em;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #102236;
+    z-index: 999;
+    border: 0.2em;
+    text-align: center;
+}
+
+header {
+    z-index: 1000;
+}
+
+.Cabechalho {
+    position: fixed;
+    top: 0em;
+    left: 0em;
+    width: 100%;
+    height: 7em;
+    background-color: #102236;
+    text-align: center;
+    padding: 2.1em auto;
+    border-radius: 0 0 8px 8px;
+}
+
+.DivLogotipo {
+    height: 0em;
+    position: fixed;
+    top: 0em;
+}
+
+.logotipo {
+    right: 4em;
+    width: 5em;
+    height: 4em;
+    float: left;
+    margin-top: 0.2em;
+    margin-bottom: 0em;
+    margin-left: 2em;
+}
+
+.NomedoSite {
+    color: #F19D00;
+    font-size: 2em;
+    font-family: "Merriweather", serif;
+    position: fixed;
+    margin-top: 0.7em;
+    margin-left: 3em;
+    letter-spacing: 0.1em;
+    font-weight: 400;
+}
+
+
+
+.BarraMenuSup {
+    position: fixed;
+    top: 5em;
+    left: 0;
+    width: 100%;
+    height: 2.4em;
+    background-color: #c9c3c3;
+    display: flex;
+    justify-content: space-between;     
+    align-items: center;
+    padding: 0 1em;
+    box-sizing: border-box;
+    border-radius: 0 0 0.5em 0.5em;
+}
+
+.submenu {
+    font-size: 1em;
+    margin-left: 2em;
+    word-spacing: 1.5em;
+}
+
+.linksubmenu {
+    text-decoration: none;
+    color: black;
+    font-weight: 300;
+}
+
+.linksubmenu:hover {
+    color: blue;
+    text-decoration: none;
+}
+
+.pesquisar {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+#barrapesquisa {
+    width: 30em;
+    height: 2em;
+    padding-left: 5em;
+    padding-right: 5em;
+    margin-top: 0.02em;
+    border: 0.01em solid white;
+    background-color: white;
+    margin-left: 4em;
+    margin-right: 12em;
+    border-radius: 0.5em;
+}
+
+.imagembotaopesquisa {
+    position: absolute;
+    width: 2em;
+    height: auto;
+    margin-left: 5em;
+    padding-top: 0.2em;
+    pointer-events: none;
+}
+
+.icones-direita {
+    display: flex;
+    align-items: center;
+    gap: 1em; 
+    margin-left: auto; 
+}
+
+
+
+.imagembotaologim,
+.imagembotaocontato,
+.imagembotaocarrinho,
+.fotoperfil {
+    width: 2em;
+    height: 2em;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.pesquisar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin: 0 auto; 
+}
+
+@media (max-width: 1150px) {
+    .pesquisar {
+        margin: 0;
+    }
+    
+    #barrapesquisa {
+        width: 15em;
+    }
+    
+    .submenu {
+        font-size: 0.8em;
+        word-spacing: 0.6em;
+    }
+    
+    .icones-direita {
+        gap: 0.5em;
+    }
+}
+
+main {
+    flex: 1;
+    margin-top: 9.4em;
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: flex-start; 
+}
+
+#primeiro, #segundo {
+    scroll-margin-top: 10em;
+}
+
+footer {
+    background-color: #102236;
+    width: 100%;
+    height: 3.5em;
+    color: #c9c3c3;
+    max-height: 100vh;
+    text-align: center;
+}
+
+/* --------- Estilo da Página de Carrinho --------- */
+
+.carrinho-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    margin-top: 100px;
+}
+
+.item-carrinho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: box-shadow 0.3s ease;
+}
+
+.item-carrinho:hover {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.imagem-carrinho {
+    width: 120px;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.detalhes-item {
+    flex: 1;
+    margin-left: 20px;
+}
+
+.detalhes-item h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.2em;
+    color: #333;
+}
+
+.detalhes-item p {
+    margin: 0 0 10px 0;
+    color: #666;
+}
+
+.quantidade {
+    display: flex;
+    align-items: center;
+}
+
+.quantidade button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    margin: 0 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+.quantidade button:hover {
+    background-color: #45a049;
+}
+
+.quantidade span {
+    min-width: 25px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.finalizar-compra {
+    text-align: right;
+    margin-top: 30px;
+}
+
+.finalizar-compra button {
+    background-color: #FF5722;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.finalizar-compra button:hover {
+    background-color: #e64a19;
+}
+
+/* Responsividade*/
+@media (max-width: 600px) {
+    .item-carrinho {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .imagem-carrinho {
+        width: 100%;
+        height: auto;
+        margin-bottom: 10px;
+    }
+
+    .finalizar-compra {
+        text-align: center;
+    }
+}
+

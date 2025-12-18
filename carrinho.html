@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho de Compras - E-MoB</title>
+    <link rel="stylesheet" href="stylesscarrinho.css">
+
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="Cabechalho">
+            <div class="DivLogotipo">
+                <img class="logotipo" src="imagens/logotipo.jpg" alt="logotipo">
+                <h1 class="NomedoSite">E-MoB</h1>
+            </div>
+
+            <div class="BarraMenuSup">
+                <p class="submenu">
+                    <a class="linksubmenu" href="home.html">Início</a>
+                </p>
+
+                <div class="pesquisar">
+                    <input id="barrapesquisa" type="text" placeholder="Pesquisar...">
+                    <img class="imagembotaopesquisa" src="imagens/lupa.svg" alt="pesquisa">
+                </div>
+
+                <!-- Botão de login -->
+
+            <div class="icones-direita">
+                <!-- Botão de login -->
+                <a href="#" id="botaoLoginLink">
+                    <img id="botaoLogin" class="imagembotaologim" src="imagens/logim.svg" alt="Login">
+                </a>
+
+                <a href="contato.html"><img class="imagembotaocontato" src="imagens/contatovsg.svg" alt="Contato"></a>
+                <a href="carrinho.html"><img class="imagembotaocarrinho" src="imagens/carrinho.svg" alt="Carrinho"></a>
+                <img id="foto-usuario" class="fotoperfil" src="imagens/iconefoto.jpeg">
+            </div>
+</div>
+
+                <!-- <a href="#" id="botaoLoginLink">
+                    <img id="botaoLogin" class="imagembotaologim" src="imagens/logim.svg" alt="Login">
+                </a>
+
+                <a href="#"><img class="imagembotaocontato" src="imagens/contatovsg.svg" alt="Contato"></a>
+                <a href="carrinho.html"><img class="imagembotaocarrinho" src="imagens/carrinho.svg" alt="Carrinho"></a>
+                <img id="foto-usuario" class="fotoperfil" src="imagens/iconefoto.jpeg">
+            </div>
+        </div> -->
+    </header>
+
+    <!-- Corpo do Carrinho -->
+    <main class="carrinho-container">
+        <h1>Meu Carrinho</h1>
+
+        <!-- Exemplo de Item no Carrinho -->
+        <div class="item-carrinho" data-preco="1345.84">
+            <img src="imagens/estante.jpg" class="imagem-carrinho" alt="Estante">
+            <div class="detalhes-item">
+                <h3>Estante para Escritório Sue 180 cm MDF Branco</h3>
+                <p>Preço unitário: R$ 1.345,84</p>
+                <div class="quantidade">
+                    <button onclick="alterarQuantidade(this, -1)">-</button>
+                    <span>1</span>
+                    <button onclick="alterarQuantidade(this, 1)">+</button>
+                </div>
+                <p>Total do item: R$ <span class="total-item">1345.84</span></p>
+            </div>
+        </div>
+
+        <div class="item-carrinho" data-preco="2204.10">
+            <img src="imagens/sofa.jpg" class="imagem-carrinho" alt="Sofá">
+            <div class="detalhes-item">
+                <h3>Sofá 3 Lugares com 1,88 metros de Espuma D33</h3>
+                <p>Preço unitário: R$ 2.204,10</p>
+                <div class="quantidade">
+                    <button onclick="alterarQuantidade(this, -1)">-</button>
+                    <span>2</span>
+                    <button onclick="alterarQuantidade(this, 1)">+</button>
+                </div>
+                <p>Total do item: R$ <span class="total-item">4408.20</span></p>
+            </div>
+        </div>
+
+        <div class="item-carrinho" data-preco="2719.90"> 
+            <img src="imagens/mesa-demesajantar.jpg" class="imagem-carrinho" alt="Mesa de Jantar">
+            <div class="detalhes-item">
+                <h3>Mesa de jantar 6 Cadeiras Madeira Maciça &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h3>
+                <p>Preço unitário:R$ 2.719,90 no pix</p>
+                <div class="quantidade">
+                    <button onclick="alterarQuantidade(this, -1)">-</button>
+                    <span>2</span>
+                    <button onclick="alterarQuantidade(this, 1)">+</button>
+                </div>
+                <p>Total do item: R$ <span class="total-item">2719.90</span></p>
+            </div>
+        </div>
+
+        <!-- Total Geral -->
+        <h2>Total Geral: R$ <span id="total-geral">5754.04</span></h2>
+
+        <!-- Botão de Finalizar -->
+        <div class="finalizar-compra">
+            <button onclick="finalizarCompra()">Finalizar Compra</button>
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="rodape">
+            <p>&copy 2025 E-MoB. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            atualizarTotais();
+        });
+
+        function alterarQuantidade(botao, valor) {
+            const span = botao.parentNode.querySelector('span');
+            let quantidade = parseInt(span.innerText);
+            quantidade += valor;
+            if (quantidade < 1) quantidade = 1;
+            span.innerText = quantidade;
+            atualizarTotais();
+        }
+
+        function atualizarTotais() {
+            let totalGeral = 0;
+            const itens = document.querySelectorAll('.item-carrinho');
+
+            itens.forEach(function(item) {
+                const precoUnitario = parseFloat(item.getAttribute('data-preco'));
+                const quantidade = parseInt(item.querySelector('.quantidade span').innerText);
+                const totalItem = precoUnitario * quantidade;
+
+                item.querySelector('.total-item').innerText = totalItem.toFixed(2);
+                totalGeral += totalItem;
+            });
+
+            document.getElementById('total-geral').innerText = totalGeral.toFixed(2);
+        }
+
+        function finalizarCompra() {
+            alert('Compra finalizada! Obrigado pela preferência.');
+        }
+    </script>
+
+</body>
+</html>

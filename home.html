@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho grupo 5 (e-mob)</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Link da fonte do título -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="Cabechalho">
+            <div class="DivLogotipo">
+                <img class="logotipo" src="imagens/logotipo.jpg" alt="logotipo">
+                <h1 class="NomedoSite">E-MoB</h1>
+            </div>
+
+            <div class="BarraMenuSup">
+                <!-- <a href="menu.html"><img class="imagembotaomenu" src="imagens/menu.svg" alt="Menu"></a> -->
+
+                <p class="submenu">
+                    <a class="linksubmenu" href="#primeiro">Destaques</a>
+                    <a class="linksubmenu" href="#segundo">Ambientes</a>
+                    <a class="linksubmenu" href="#terceiro">Conceitos</a>
+                </p>
+
+                <!-- Botão de pesquisa -->
+                <div class="pesquisar">
+                    <input id="barrapesquisa" type="text" placeholder="Pesquisar...">
+                    <img class="imagembotaopesquisa" src="imagens/lupa.svg" alt="pesquisa">
+                </div>
+
+                <div class="botoesajuda">
+                    <!-- Botão de login -->
+                    <a href="#" id="botaoLoginLink">
+                        <img id="botaoLogin" class="imagembotaologim" src="imagens/logim.svg" alt="Login">
+                    </a>
+
+                    <!-- Botão de contato -->
+                    <a href="contato.html"><img class="imagembotaocontato" src="imagens/contatovsg.svg" alt="Contato"></a>
+
+                    <!-- Botão de compra -->
+                    <a href="carrinho.html"><img class="imagembotaocarrinho" src="imagens/carrinho.svg" alt="Carrinho"></a>
+
+                    <!-- Foto do usuário após o login -->
+                    <img id="foto-usuario" class="fotoperfil" src="imagens/iconefoto.jpeg">
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Formulário de Cadastro/Login -->
+        <div id="formularioCadastro" style="display: none;" class="formulario">
+            <h2>Cadastro</h2>
+            <input type="text" id="nomeUsuario" placeholder="Nome completo"><br>
+            <input type="email" id="emailUsuario" placeholder="E-mail"><br>
+            <input type="password" id="senhaUsuario" placeholder="Senha"><br>
+            <input type="file" id="imagemPerfil" accept="image/*"><br><br>
+            <img id="previewImagem" src="" alt="Pré-visualização" style="max-width: 80px; display: none;"><br><br>
+            <button onclick="fazerCadastro()">Cadastrar</button>
+            <button onclick="cancelarCadastro()">Cancelar</button>
+        </div>
+
+        <!-- Botão de Contato -->
+        <div id="BotaoContato" style="display: none;" class="BotaoContato">
+            <h2>Contato</h2>
+            <p>Precisa de Ajuda? <br> Entre em contato com nosco.</p>
+            <p style="text-align: left; color: black;"><b>Tel:</b></p>
+            <button onclick="fazerCadastro()">Cadastrar</button>
+            <button onclick="cancelarCadastro()">Cancelar</button>
+        </div>
+
+        <script src="js.js"></script>
+    </header>
+
+    <!-- Página principal -->
+    <main>
+
+        <h1 class="titulos" id="primeiro">Destaques E-MoB</h1>
+        <p class="subtitulos">Separamos só para você</p>
+
+        <div class="blocosgerais">
+
+            <div class="produto">
+                <a href="produtos.html"><img src="imagens/estante.jpg" class="imagemdestaque" alt="Estante Moderna"></a>
+                <p>Estante para Escritório Sue 180 cm MDF Branco <br>
+                    <b>R$ 1.345,84<br></b>
+                    no cartão em até <b>10x</b> de R$ 134,58
+                </p>
+            </div>
+
+            <div class="produto">
+                <a href="produtos.html"><img src="imagens/sofa.jpg" class="imagemdestaque" alt="Sofá 3 Lugares"></a>
+                <p>Sofá 3 Lugares com 1,88 metros de Espuma D33<br>
+                    <b>R$ 2204,10</b><br>
+                    <b>5% no BOLETO</b> ou 1x no Cartão
+                </p>
+            </div>
+
+            <div class="produto">
+                <a href="produtos.html"><img src="imagens/mesa-demesajantar.jpg" class="imagemdestaque"
+                        alt="Mesa de Jantar"></a>
+                <p>Mesa de jantar 6 Cadeiras Madeira Maciça<br>
+                    <b>R$ 2.719,90 No Pix</b><br>
+                    R$ 3.022,11
+                    em até <b>12x</b> sem juros
+                </p>
+            </div>
+
+
+        </div>
+
+
+        <h1 class="titulos environments" id="segundo">Ambientes E-MoB</h1>
+        <p class="subtitulos">Transforme sua casa em seu lar</p>
+
+        <div class="blocosgerais dois">
+
+            <div class="produto">
+                <a class="image" href="produtos.html"><img src="imagens/Sala.jpg" class="imagemdestaque ambientes"
+                        alt="Sala"></a>
+                <p>Sala</p>
+            </div>
+
+            <div class="produto">
+                <a class="image" href="produtos.html"><img src="imagens/quarto.jpg" class="imagemdestaque ambientes"
+                        alt="Quarto"></a>
+                <p>Quarto</p>
+            </div>
+
+            <div class="produto">
+                <a class="image" href="produtos.html"><img src="imagens/cozinha.jpg" class="imagemdestaque ambientes"
+                        alt="cozinha"></a>
+                <p>cozinha</p>
+            </div>
+
+            <div class="produto">
+                <a class="image" href="produtos.html"><img src="imagens/banheiro.jpeg" class="imagemdestaque ambientes"
+                        alt="Banheiro"></a>
+                <p>Banheiro</p>
+            </div>
+
+            <div class="produto">
+                <a class="image" href="produtos.html"><img src="imagens/varanda.jpeg" class="imagemdestaque ambientes"
+                        alt="Varanda"></a>
+                <p>Varanda</p>
+            </div>
+
+        </div>
+
+        <h1 class="titulos environments" id="terceiro">Conceitos E-MoB</h1>
+        <p class="subtitulos">Que tal se inspirar?</p>
+
+        <div class="blocosgerais tres">
+
+            <div class="produto">
+                <!-- <h2>1- Contemporâneo</h2> -->
+                <a href="produtos.html"><img src="imagens/contemporaneo.jpg" class="imagemdestaque conceito"
+                        alt="Contemporâneo"></a>
+                <p><b>1- Contemporâneo</b><br><br>As principais características que definem o estilo contemporâneo são
+                    móveis de linhas retas e
+                    sofisticadas, um visual clean e uma paleta de cores neutras e claras. Materiais como madeira,
+                    mármore, vidro e itens metálicos também se destacam. Sua concepção busca por uma circulação fluida e
+                    que garanta a funcionalidade do espaço, valorizando a amplitude visual.</p>
+            </div>
+
+            <div class="produto">
+                <!-- <h2>2- Industrial</h2> -->
+                <a href="produtos.html"><img src="imagens/industrial.jpg" class="imagemdestaque conceito"
+                        alt="Industrial"></a>
+                <p><b>2- Industrial</b><br><br>Releitura do estilo que dominou Nova York nos anos de 1960,
+                    naturalmente, o industrial realça alguns
+                    atributos de antigas fábricas, como tubulações e tijolos aparentes. A iluminação é visível por meio
+                    de conduítes aparentes e, até as lâmpadas com filamentos aparentes tem vez na decoração. No
+                    mobiliário, predomina a mistura de elementos, como a madeira rústica, o ferro envelhecido e até
+                    mesmo peças de design.</p>
+            </div>
+
+            <div class="produto">
+                <!-- <h2>3- Provençal</h2> -->
+                <a href="produtos.html"><img src="imagens/provencal.jpg" class="imagemdestaque conceito"
+                        alt="Provençal"></a>
+                <p><b>3- Provençal</b><br><br>Provença, no sul da França, é a grande inspiração para esse estilo. A
+                    região preserva o estilo de
+                    vida do campo em meio a uma paisagem campestre maravilhosa, com muitas montanhas, mar e campos de
+                    lavanda. Não é surpresa que o estilo provençal valorize os elementos naturais, como a madeira e as
+                    flores, em uma composição romântica. Nesta concepção, a madeira clara ou pintada de branco é a
+                    preferência para compor os ambientes, e os móveis revelam linhas arredondadas e detalhes
+                    ornamentados, assim como a aparência de envelhecidos. </p>
+            </div>
+
+            <div class="produto">
+                <!-- <h2>4- Minimalista</h2> -->
+                <a href="produtos.html"><img src="imagens/minimalista.jpg" class="imagemdestaque conceito"
+                        alt="Minimalista"></a>
+                <p><b>4- Minimalista</b><br><br>O nome se refere aos movimentos artísticos que aconteceram durante o
+                    século XX e usavam poucos
+                    elementos, porém fundamentais, como base de expressão. Na decoração, não é diferente. A expressão
+                    "menos é mais" tem muito a dizer sobre esse estilo, que tem o branco e tons muito claros como
+                    predominância. Nos ambientes, apenas aquilo que é necessário para o dia a dia dos moradores. Nada de
+                    adornos desnecessários e peças rebuscadas, o design clean e leveza na composição sintetizam o
+                    minimalismo.</p>
+            </div>
+
+            <div class="produto">
+
+                <a href="produtos.html"><img src="imagens/rustico.jpg" class="imagemdestaque conceito"
+                        alt="Rústico"></a>
+
+                <p><b>5- Rústico</b><br><br>Perfeito para quem busca trazer a atmosfera do campo para dentro ou fora
+                    de casa, o estilo rústico
+                    explora as texturas e imperfeições dos elementos naturais na composição dos ambientes. Entre as
+                    escolhas mais comuns deste conceito, estão elementos como pedras, vime, madeira, cerâmica, linho,
+                    palha e couro. A aparência desgastada dos objetos também é valorizada, como é o caso dos móveis de
+                    madeira com pintura em pátina e metais com aparência de oxidados.</p>
+            </div>
+
+    </main>
+
+    <footer>
+        <div class="rodape">
+            <p>&copy 2025 E-MoB. Todos os direitos reservados.</p>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>

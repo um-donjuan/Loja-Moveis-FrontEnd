@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contato - Seu Site</title>
+    <link rel="stylesheet" href="stylescontato.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="Cabechalho">
+        <div class="DivLogotipo">
+            <img src="imagens/logotipo.jpg" alt="Logotipo" class="logotipo">
+        </div>
+        <div class="NomedoSite">E-MoB</div>
+        <div class="BarraMenuSup">
+            <div class="submenu">
+                <a href="home.html" class="linksubmenu">Início</a>
+            </div>
+
+            <div class="pesquisar">
+                <input id="barrapesquisa" type="text" placeholder="Pesquisar...">
+                <img class="imagembotaopesquisa" src="imagens/lupa.svg" alt="pesquisa">
+            </div>
+
+            <div class="botoesajuda">
+                <a href="login.html" title="Login / Cadastro">
+                    <img class="imagembotaologim" src="imagens/logim.svg" alt="Login">
+                </a>
+
+                <a href="contato.html" title="Contato">
+                    <img class="imagembotaocontato" src="imagens/contatovsg.svg" alt="Contato">
+                </a>
+
+                <a href="carrinho.html" title="Carrinho">
+                    <img class="imagembotaocarrinho" src="imagens/carrinho.svg" alt="Carrinho">
+                </a>
+
+                <img id="foto-usuario" class="fotoperfil" src="imagens/iconefoto.jpeg">
+
+            </div>
+        </div>
+
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <section id="contato">
+            <h1 class="titulos">Fale Conosco</h1>
+            <p class="subtitulos">Envie uma mensagem com dúvidas, sugestões ou feedback.</p>
+
+            <form class="formulario" action="#" method="post">
+                <div style="margin-bottom: 1em;">
+                    <input type="text" name="nome" placeholder="Seu nome"
+                        style="width: 100%; height: 2.2em; border-radius: 0.5em; border: none; padding-left: 0.5em;">
+                </div>
+                <div style="margin-bottom: 1em;">
+                    <input type="email" name="email" placeholder="Seu e-mail"
+                        style="width: 100%; height: 2.2em; border-radius: 0.5em; border: none; padding-left: 0.5em;">
+                </div>
+                <div style="margin-bottom: 1em;">
+                    <textarea name="mensagem" placeholder="Digite sua mensagem aqui" rows="5"
+                        style="width: 100%; border-radius: 0.5em; border: none; padding: 0.5em;"></textarea>
+                </div>
+                <button type="submit"
+                    style="padding: 0.7em 2em; background-color: #102236; color: white; border: none; border-radius: 0.5em; cursor: pointer;">
+                    Enviar
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>© 2025 - Seu Site. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+
+</html>
